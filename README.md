@@ -4,7 +4,7 @@
 
 課程是「AI 生物資訊技術臨床運用」（兩小時）的實作部分，重點不在於哪個模型最準，而是讓學生看到：**這些分數從哪裡來、怎麼算、能不能相信**。
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<你的GitHub帳號>/<repo名稱>/blob/main/notebooks/AI_variant_classification.ipynb)　← 開啟後請先「檔案 → 在雲端硬碟中儲存副本」
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Po-yuLin/MedicalAICourse_GeneticVariantClassification/blob/main/notebooks/AI_variant_classification.ipynb)　← 開啟後請先「檔案 → 在雲端硬碟中儲存副本」
 
 ---
 
